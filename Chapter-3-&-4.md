@@ -35,7 +35,7 @@
 
 # 4장. 엔티티 맵핑
 <aside>
-💡 스스로 간단한 요구사항을 정의하고, 요구사항에 따라 엔티티를 직접 맵핑해보자.
+💡 스스로 간단한 요구사항을 정의하고, 요구사항에 따라 엔티티를 맵핑해보자.
 
 </aside>
 
@@ -44,8 +44,8 @@
 - 요구사항을 아래와 같이 정의해보자
     
     ```
-    1. 아래의 요청의 request parameters에 대해 로그를 쌓고 싶다
-    '/api/height/range?monthAfterBirth=<생후개월>&height=<cm 단위의 신장>&sex=<성별>'
+    1. 아래의 HTTP 요청의 request parameters에 대해 로그를 찍고 싶다.
+       '/api/height/range?monthAfterBirth=<생후개월>&height=<cm 단위의 신장>&sex=<성별>'
     2. 로그에는 반드시 로그 데이터의 생성 날짜시간에 대한 데이터가 포함되어야 한다
     ```
     
@@ -58,8 +58,6 @@
     
     ```java
     @Entity
-    @Getter
-    @NoArgsConstructor
     public class HeightRangeRequestLog {
     
         @Id
