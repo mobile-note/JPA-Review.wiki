@@ -1,4 +1,4 @@
-## 질문https://github.com/mobile-note/JPA-Review/wiki/_new
+## 질문
 
 ## 8장 - 프록시와 연관관계 관리
 - JPA 표준명세로 지연 로딩을 구현하는 방법 2가지 
