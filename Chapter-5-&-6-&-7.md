@@ -1,10 +1,10 @@
-# 요구사항 분석 내용
-- [요구사항 내용](https://github.com/mobile-note/JPA-Review/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
+# 요구사항 분석
+- [요구사항 및 분석](https://github.com/mobile-note/JPA-Review/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 # 질문 정리
 
 - 일대다 양방향 관계를 설정할 때, 비주인쪽을 읽기전용으로 설정하는 이유는 무엇인가? 
 
-      -> RDB 상에서는 외래키 있는 테이블에서만 갱신이 가능함.
+      -> (성우님) RDB 상에서는 외래키 있는 테이블에서만 갱신이 가능함.
 
 - 양방향 관계에서 참조 관계의 객체를 호출할 때, 무한루프에 빠질 수 있는 이유는 무엇인가? 
 
