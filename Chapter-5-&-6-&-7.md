@@ -44,10 +44,6 @@
 
 - `연관관계 비주인` 객체에 `@mappedBy` 활용하여 주인 객체를 참조하도록 설정한다. 1:N 양방향 관계에서 `연관관계 비주인`(N에 해당)은 읽기만 가능하다. 관련 설정을 위해 N객체에 insertable, updatable을 모두 false로 설정해야 한다
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ec0bda27-0390-4ef8-9638-990f9f52abfb/Untitled.png)
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b08233f8-5687-4858-8760-629465589bda/Untitled.png)
-
 
     
 
