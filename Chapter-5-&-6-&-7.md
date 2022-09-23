@@ -70,7 +70,7 @@
 # 7장. 고급 매핑
 
 <aside>
-💡 상속 관계 맵핑의 Best Practice는 Type Modeling 중에서 ‘조인 전략'을 선택하는 것이 최선이다
+💡 상속 관계 맵핑의 Best Practice는 Type Modeling 중에서 ‘조인 전략'을 선택하는 것
 
 </aside>
 
