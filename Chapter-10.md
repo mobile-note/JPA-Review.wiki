@@ -21,7 +21,7 @@ select ms from Meeting m
 inner join m.members ms
 where ms.dtype = :memberType and m.id = :meetingId
 ```
-### 2) 특정일에 예약된 회의에 대한 핵심 정보 조회 쿼리
+### 2) 특정일에 예약된 모든 회의에 대한 핵심 정보 조회 쿼리
 ```
 
 ```
@@ -30,7 +30,7 @@ where ms.dtype = :memberType and m.id = :meetingId
 ```
 
 ```
-### 2) 특정일에 예약된 회의에 대한 핵심 정보 조회 쿼리
+### 2) 특정일에 예약된 모든 회의에 대한 핵심 정보 조회 쿼리
 ```
 
 ```
@@ -39,7 +39,7 @@ where ms.dtype = :memberType and m.id = :meetingId
 ```
 
 ```
-### 2) 특정일에 예약된 회의에 대한 핵심 정보 조회 쿼리
+### 2) 특정일에 예약된 모든 회의에 대한 핵심 정보 조회 쿼리
 ```
 
 ```
