@@ -17,13 +17,16 @@
 ## 나. 쿼리 by 만진님
 ### 1) 특정 회의 관련자 조회 쿼리
 ```SQL
-select ms from Meeting m
-inner join m.members ms
-where ms.dtype = :memberType and m.id = :meetingId
+select mm from MeetingMember mm
+	inner join mm.meeting m
+	on m.id = :meetingId
+where mm.dtype = :memberType
 ```
 ### 2) 특정일에 예약된 모든 회의에 대한 핵심 정보 조회 쿼리
 ```SQL
-
+select b.bookingDateTime, m.places, m.title from BookingInTime b
+inner join b.meeting m
+where b.bookingDateTime between :startDateTime and :endDateTime
 ```
 ## 다. 쿼리 by 성우님
 ### 1) 특정 회의 관련자 조회 쿼리
