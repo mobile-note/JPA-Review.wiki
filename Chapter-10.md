@@ -24,8 +24,10 @@ where mm.dtype = :memberType
 ```
 ### 2) 특정일에 예약된 모든 회의에 대한 핵심 정보 조회 쿼리
 ```SQL
-select b.bookingDateTime, m.places, m.title from BookingInTime b
-inner join b.meeting m
+# JPQL
+select b.bookingDateTime, m from BookingInTime b
+			inner join b.meeting m
+		        fetch join m.places
 where b.bookingDateTime between :startDateTime and :endDateTime
 ```
 ## 다. 쿼리 by 성우님
