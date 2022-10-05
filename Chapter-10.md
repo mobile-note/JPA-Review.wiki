@@ -27,7 +27,7 @@ where mm.dtype = :memberType
 # JPQL
 select b.bookingDateTime, m from BookingInTime b
 			inner join b.meeting m
-		        fetch join m.places
+		        join fetch m.places
 where b.bookingDateTime between :startDateTime and :endDateTime
 ```
 ## 다. 쿼리 by 성우님
