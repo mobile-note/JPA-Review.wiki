@@ -46,10 +46,15 @@ where DATE_FORMAT(m.startDate,'%Y%m%d') = :meetingByDate
 ```
 ## 라. 쿼리 by 재우님
 ### 1) 특정 회의 관련자 조회 쿼리
-```SQL
 
+```SQL
+SELECT r FROM Reservation r
+   INNER JOIN r.Attendees a
+WHERE a.reservationId = :reservationId
 ```
 ### 2) 특정일에 예약된 모든 회의에 대한 핵심 정보 조회 쿼리
 ```SQL
-
+SELECT r FROM Reservation r
+    INNER JOIN r.ReservationOffice ro
+WHERE DATE_FORMAT(r.startDate,'%Y%m%d') < :startDate AND DATE_FORMAT(r.endDate,'%Y%m%d') > :endDate
 ```
