@@ -56,5 +56,5 @@ WHERE a.reservationId = :reservationId
 ```SQL
 SELECT r FROM Reservation r
     INNER JOIN r.ReservationOffice ro
-WHERE DATE_FORMAT(r.startDate,'%Y%m%d') < :startDate AND DATE_FORMAT(r.endDate,'%Y%m%d') > :endDate
+WHERE DATE_FORMAT(r.startDate,'%Y%m%d') > :startDate AND DATE_FORMAT(r.endDate,'%Y%m%d') < :endDate
 ```
