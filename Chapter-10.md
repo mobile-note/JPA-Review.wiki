@@ -33,11 +33,17 @@ where b.bookingDateTime between :startDateTime and :endDateTime
 ## 다. 쿼리 by 성우님
 ### 1) 특정 회의 관련자 조회 쿼리
 ```SQL
-
+select mm from MeetingMember mm
+   inner join mm.meeting m
+   on.m.id = mm.meetingId
+where m.meetingId = :meetingId  
 ```
 ### 2) 특정일에 예약된 모든 회의에 대한 핵심 정보 조회 쿼리
 ```SQL
-
+select m from Meeting m
+  inner join m.meetingHistory mh
+  on m.id = mh.meetingId
+where DATE_FORMAT(m.startDate,'%Y%m%d') = :meetingByDate
 ```
 ## 라. 쿼리 by 재우님
 ### 1) 특정 회의 관련자 조회 쿼리
