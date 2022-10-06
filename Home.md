@@ -1,3 +1,6 @@
 ## [Chapter 1 & 2](https://github.com/mobile-note/JPA-Review/wiki/Chapter-1-&-2)
 ## [Chapter 3 & 4](https://github.com/mobile-note/JPA-Review/wiki/Chapter-3-&-4)
 ## [Chapter 5 & 6 & 7](https://github.com/mobile-note/JPA-Review/wiki/Chapter-5-&-6-&-7)
+## [Chapter 8 & 9](https://github.com/mobile-note/JPA-Review/wiki/Chapter-8-&-9)
+## [Chapter 10](https://github.com/mobile-note/JPA-Review/wiki/Chapter-10)
+## [Chapter 12 & 13](https://github.com/mobile-note/JPA-Review/wiki/Chapter-12-&-13)
