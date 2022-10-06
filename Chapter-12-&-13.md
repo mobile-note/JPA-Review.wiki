@@ -6,7 +6,7 @@
 - SimpleJpaRepository에 `@Repository` 가 붙게 됨으로써 JPA 예외를 스프링이 추상화한 예외로 변경된다고 한다. 이렇게 예외를 변경할 때의 이점은 무엇인가?
     
 
-- SimpleJpaRepository를 보면 클래스 범위에서 다음과 같은 트랜잭션 어노테이션(`@Transactional(readOnly = true)` )이 붙는다. 클래스 범위에서 기본값으로 `readOnly = true`를 지정한 의도는 무엇인가?
+- @Transactional(readOnly = true)와 @Transactional(readOnly = false)의 차이는 무엇인가?
     
 
 - 트랙잭션이 적용된 서비스에 트랜잭션이 적용된 레파지토리가 사용되었을 경우, 영속성 컨텍스트의 생애주기는 어떤 트랜잭션을 따라가는가?
