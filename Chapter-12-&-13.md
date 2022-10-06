@@ -1,6 +1,6 @@
 # 12장. 스프링 데이터 JPA
 ## 가. 질문 정리
-- Spring Data JPA 공통 인터페이스가 자동으로 구현되는 흐름은?
+- Spring Data JPA가 제공하는 공통 인터페이스(JpaRepository)가 자동으로 구현되는 흐름은?
 
 
 - SimpleJpaRepository에 `@Repository` 가 붙게 됨으로써 JPA 예외를 스프링이 추상화한 예외로 변경된다고 한다. 이렇게 예외를 변경할 때의 이점은 무엇인가?
