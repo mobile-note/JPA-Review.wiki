@@ -19,16 +19,12 @@
 
 </aside>
 
-## 질문 정리
-
+## 가. 질문 정리
+- 비관적 락과 비교할 때, 낙관적 락은 어떤 이점이 있는가?
 - REFEATABLE READ의 문제점에 해당하는 PHANTOM READ에 대해 설명할 수 있는가?
 - 낙관적 락과 비관적 락의 차이는?
 - 2차 캐시 활용에 있어 주의사항은?
 
-## 가. READ COMMITED
+## 나. READ COMMITED
 
 - JPA의 Default Transaction Level은 mysql jdbc driver 기준으로 READ COMMITED에 해당한다. 하지만 JPA의 영속성 컨텍스트 활용에 따라 Trasaction Level이 REFEATABLE READ까지 향상될 수 있다.
-
-## 나. OPTIMISTIC LOCK
-
-- `왜 낙관적 락을 권장하지? 비관적 락을 사용하는 것과 비교하면 어떤 이점이 있는가?`
