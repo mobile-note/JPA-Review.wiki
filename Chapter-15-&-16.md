@@ -27,4 +27,4 @@
 
 ## 나. READ COMMITED
 
-- JPA의 Default Transaction Level은 mysql jdbc driver 기준으로 READ COMMITED에 해당한다. 하지만 JPA의 영속성 컨텍스트 활용에 따라 Trasaction Level이 REFEATABLE READ까지 향상될 수 있다.
+- JPA의 Default Transaction Level은 READ COMMITED로 설정해도 JPA의 영속성 컨텍스트 활용에 따라 Trasaction Level이 REFEATABLE READ까지 향상될 수 있다.
